@@ -13,7 +13,7 @@
 <rect x="0" y="232" width="1600" height="4" fill="#C8A96A"/>
 <text class="sans" x="64" y="58" font-size="19" font-weight="700" letter-spacing="3.2" fill="#C8A96A">AGRICONVERGENCE AI · 2027 USDA RMA RAINFALL INDEX SHIFT</text>
 <text class="serif" x="62" y="118" font-size="46" font-weight="700" fill="#FAF7F0">Portfolio-Wide Loss Ratio Looks Flat (0.861 vs. 0.860).</text>
-<text class="serif" x="62" y="172" font-size="46" font-weight="700" fill="#FAF7F0">Underneath, <tspan fill="#DFC285">43% of Grid-Intervals</tspan> Diverge >$1/ac.</text>
+<text class="serif" x="62" y="172" font-size="46" font-weight="700" fill="#FAF7F0">Underneath, <tspan fill="#DFC285">43% of Grid-Intervals</tspan> Diverge &gt;$1/ac.</text>
 <text class="sans" x="64" y="210" font-size="20" font-weight="500" fill="#E4DDD0">NOAA CPC 0.25° → NCEI nClimGrid ~5 km (~11.5× finer native cell)  ·  1948 → 1951 baseline  ·  322.54M PRF acres</text>
 
 <!-- LEFT PANEL -->
@@ -37,17 +37,17 @@
 <text class="sans" x="64" y="582" font-size="15" font-weight="700" letter-spacing="2.4" fill="#9E7D3E">THE CELL-LEVEL REALITY</text>
 <text class="serif" x="64" y="616" font-size="28" font-weight="700" fill="#162B20">Share of grid-intervals crossing each threshold</text>
 
-<text class="sans" x="64" y="660" font-size="19" font-weight="600" fill="#162B20">Grid-intervals diverging >$1/acre <tspan fill="#4A5F53" font-weight="400">(2025–26 mean indemnity)</tspan></text>
+<text class="sans" x="64" y="660" font-size="19" font-weight="600" fill="#162B20">Grid-intervals diverging &gt;$1/acre <tspan fill="#4A5F53" font-weight="400">(2025–26 mean indemnity)</tspan></text>
 <rect x="64" y="672" width="560" height="34" fill="#EFEAE0"/>
 <rect x="64" y="672" width="240.8" height="34" fill="#1F4D36"/>
 <text class="serif num" x="640" y="700" font-size="30" font-weight="700" fill="#1F4D36">43%</text>
 
-<text class="sans" x="64" y="742" font-size="19" font-weight="600" fill="#162B20">Grid-intervals diverging >$5/acre <tspan fill="#4A5F53" font-weight="400">(severe repricing tail)</tspan></text>
+<text class="sans" x="64" y="742" font-size="19" font-weight="600" fill="#162B20">Grid-intervals diverging &gt;$5/acre <tspan fill="#4A5F53" font-weight="400">(severe repricing tail)</tspan></text>
 <rect x="64" y="754" width="560" height="34" fill="#EFEAE0"/>
 <rect x="64" y="754" width="56" height="34" fill="#9E7D3E"/>
 <text class="serif num" x="640" y="782" font-size="30" font-weight="700" fill="#9E7D3E">10%</text>
 
-<text class="sans" x="64" y="824" font-size="19" font-weight="600" fill="#162B20">Grid-intervals with >5% long-run loss-ratio shift</text>
+<text class="sans" x="64" y="824" font-size="19" font-weight="600" fill="#162B20">Grid-intervals with &gt;5% long-run loss-ratio shift</text>
 <rect x="64" y="836" width="560" height="34" fill="#EFEAE0"/>
 <rect x="64" y="836" width="50.4" height="34" fill="#C8A96A"/>
 <text class="serif num" x="640" y="864" font-size="30" font-weight="700" fill="#9E7D3E">~9%</text>
@@ -96,7 +96,7 @@
 <!-- FOOTER -->
 <rect x="0" y="936" width="1600" height="64" fill="#1F4D36"/>
 <rect x="0" y="932" width="1600" height="4" fill="#C8A96A"/>
-<text class="sans" x="64" y="963" font-size="14.5" fill="#E4DDD0">Sources: USDA RMA (Apr 30 & Jun 2026); NDSU ARPC, Childress, Keeler & Turner</text>
-<text class="sans" x="64" y="984" font-size="14.5" fill="#E4DDD0">(Oct 30, upd. Dec 3, 2026) & ARPC Brief 2026-08 (Mar 2026).</text>
+<text class="sans" x="64" y="963" font-size="14.5" fill="#E4DDD0">Sources: USDA RMA (Apr 30 &amp; Jun 2026); NDSU ARPC, Childress, Keeler &amp; Turner</text>
+<text class="sans" x="64" y="984" font-size="14.5" fill="#E4DDD0">(Oct 30, upd. Dec 3, 2026) &amp; ARPC Brief 2026-08 (Mar 2026).</text>
 <text class="sans" x="1536" y="975" font-size="17" font-weight="600" text-anchor="end" fill="#DFC285">Full 3-Tab Underwriting Workbook + 26-Page Briefing ($20) · agriconvergenceai.com/guide.html</text>
 </svg>
