@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+  <style>
+    .serif { font-family: 'Source Serif Pro', 'Liberation Serif', Georgia, serif; }
+    .sans  { font-family: 'Inter', 'Source Sans 3', Arial, sans-serif; }
+    .num   { font-variant-numeric: tabular-nums; }
+  </style>
+</defs>
+<rect width="1600" height="1000" fill="#FAF7F0"/>
+
+<!-- HEADER -->
+<rect x="0" y="0" width="1600" height="232" fill="#1F4D36"/>
+<rect x="0" y="232" width="1600" height="4" fill="#C8A96A"/>
+<text class="sans" x="64" y="58" font-size="19" font-weight="700" letter-spacing="3.2" fill="#C8A96A">AGRICONVERGENCE AI · 2027 USDA RMA RAINFALL INDEX SHIFT</text>
+<text class="serif" x="62" y="118" font-size="46" font-weight="700" fill="#FAF7F0">Portfolio-Wide Loss Ratio Looks Flat (0.861 vs. 0.860).</text>
+<text class="serif" x="62" y="172" font-size="46" font-weight="700" fill="#FAF7F0">Underneath, <tspan fill="#DFC285">43% of Grid-Intervals</tspan> Diverge >$1/ac.</text>
+<text class="sans" x="64" y="210" font-size="20" font-weight="500" fill="#E4DDD0">NOAA CPC 0.25° → NCEI nClimGrid ~5 km (~11.5× finer native cell)  ·  1948 → 1951 baseline  ·  322.54M PRF acres</text>
+
+<!-- LEFT PANEL -->
+<text class="sans" x="64" y="286" font-size="15" font-weight="700" letter-spacing="2.4" fill="#9E7D3E">THE PORTFOLIO ILLUSION</text>
+<text class="serif" x="64" y="322" font-size="28" font-weight="700" fill="#162B20">National long-run loss ratio, CPC vs. NCEI</text>
+
+<rect x="64" y="344" width="320" height="150" rx="6" fill="#FFFFFF" stroke="#E4DDD0" stroke-width="1.5"/>
+<text class="sans" x="88" y="378" font-size="16" font-weight="600" letter-spacing="1.2" fill="#4A5F53">NOAA CPC · 1948 BASELINE</text>
+<text class="serif num" x="86" y="452" font-size="72" font-weight="700" fill="#1F4D36">0.861</text>
+<text class="sans" x="88" y="480" font-size="15" fill="#4A5F53">Aggregate long-run loss ratio</text>
+
+<rect x="404" y="344" width="320" height="150" rx="6" fill="#FFFFFF" stroke="#E4DDD0" stroke-width="1.5"/>
+<text class="sans" x="428" y="378" font-size="16" font-weight="600" letter-spacing="1.2" fill="#4A5F53">NCEI nClimGrid · 1951 BASELINE</text>
+<text class="serif num" x="426" y="452" font-size="72" font-weight="700" fill="#1F4D36">0.860</text>
+<text class="sans" x="428" y="480" font-size="15" fill="#4A5F53">Aggregate long-run loss ratio</text>
+
+<text class="sans" x="64" y="524" font-size="17" font-style="italic" fill="#4A5F53">Near-identical national mean — the aggregate view barely moves.</text>
+
+<line x1="64" y1="548" x2="724" y2="548" stroke="#E4DDD0" stroke-width="1.5"/>
+
+<text class="sans" x="64" y="582" font-size="15" font-weight="700" letter-spacing="2.4" fill="#9E7D3E">THE CELL-LEVEL REALITY</text>
+<text class="serif" x="64" y="616" font-size="28" font-weight="700" fill="#162B20">Share of grid-intervals crossing each threshold</text>
+
+<text class="sans" x="64" y="660" font-size="19" font-weight="600" fill="#162B20">Grid-intervals diverging >$1/acre <tspan fill="#4A5F53" font-weight="400">(2025–26 mean indemnity)</tspan></text>
+<rect x="64" y="672" width="560" height="34" fill="#EFEAE0"/>
+<rect x="64" y="672" width="240.8" height="34" fill="#1F4D36"/>
+<text class="serif num" x="640" y="700" font-size="30" font-weight="700" fill="#1F4D36">43%</text>
+
+<text class="sans" x="64" y="742" font-size="19" font-weight="600" fill="#162B20">Grid-intervals diverging >$5/acre <tspan fill="#4A5F53" font-weight="400">(severe repricing tail)</tspan></text>
+<rect x="64" y="754" width="560" height="34" fill="#EFEAE0"/>
+<rect x="64" y="754" width="56" height="34" fill="#9E7D3E"/>
+<text class="serif num" x="640" y="782" font-size="30" font-weight="700" fill="#9E7D3E">10%</text>
+
+<text class="sans" x="64" y="824" font-size="19" font-weight="600" fill="#162B20">Grid-intervals with >5% long-run loss-ratio shift</text>
+<rect x="64" y="836" width="560" height="34" fill="#EFEAE0"/>
+<rect x="64" y="836" width="50.4" height="34" fill="#C8A96A"/>
+<text class="serif num" x="640" y="864" font-size="30" font-weight="700" fill="#9E7D3E">~9%</text>
+
+<text class="sans" x="64" y="898" font-size="15" fill="#4A5F53">Each bar is an independent share of observed grid-intervals (NDSU ARPC, Jul 2025–Jul 2026);</text>
+<text class="sans" x="64" y="918" font-size="15" fill="#4A5F53">thresholds overlap and are not additive. Bar scale: 0–100% of grid-intervals (track = 100%).</text>
+
+<!-- divider -->
+<line x1="780" y1="262" x2="780" y2="912" stroke="#E4DDD0" stroke-width="1.5"/>
+
+<!-- RIGHT PANEL -->
+<text class="sans" x="824" y="286" font-size="15" font-weight="700" letter-spacing="2.4" fill="#9E7D3E">STRUCTURAL RESOLUTION</text>
+<text class="serif" x="824" y="322" font-size="28" font-weight="700" fill="#162B20">One legacy cell vs. ~11.5× finer native cells</text>
+
+<!-- nested area comparison: big 300x300 at 824,356; small side = 300/sqrt(11.5) = 88.47 -->
+<rect x="824" y="356" width="300" height="300" fill="#FFFFFF" stroke="#1F4D36" stroke-width="3"/>
+<rect x="824" y="567.53" width="88.47" height="88.47" fill="#C8A96A" stroke="#9E7D3E" stroke-width="2"/>
+<text class="sans" x="846" y="392" font-size="19" font-weight="700" fill="#1F4D36">1 NOAA CPC cell</text>
+<text class="sans" x="846" y="418" font-size="16" fill="#4A5F53">0.25° native · ~289 sq mi (eq.)</text>
+<text class="sans" x="846" y="442" font-size="16" fill="#4A5F53">Through 2026 · 1948 baseline</text>
+
+<text class="serif" x="1160" y="432" font-size="68" font-weight="700" fill="#9E7D3E">~11.5×</text>
+<text class="sans" x="1162" y="464" font-size="19" font-weight="600" fill="#162B20">finer native cell area</text>
+
+<rect x="1160" y="492" width="22" height="22" fill="#C8A96A" stroke="#9E7D3E" stroke-width="1.5"/>
+<text class="sans" x="1194" y="510" font-size="17" font-weight="700" fill="#9E7D3E">1 NCEI nClimGrid cell</text>
+<text class="sans" x="1194" y="534" font-size="16" fill="#4A5F53">~5 km (1/24°) native · ~25 sq mi</text>
+<text class="sans" x="1194" y="556" font-size="16" fill="#4A5F53">2027+ · 1951 baseline</text>
+
+<text class="sans" x="1160" y="612" font-size="16" fill="#4A5F53">Squares drawn with proportional</text>
+<text class="sans" x="1160" y="634" font-size="16" fill="#4A5F53">areas: small = 1/11.5 of large.</text>
+
+<text class="sans" x="824" y="692" font-size="15.5" font-style="italic" fill="#4A5F53">RMA keeps the 0.25° × 0.25° reporting grid for 2027 PRF;</text>
+<text class="sans" x="824" y="714" font-size="15.5" font-style="italic" fill="#4A5F53">the rainfall feed beneath it is upgraded to nClimGrid.</text>
+<text class="sans" x="824" y="746" font-size="15.5" fill="#162B20"><tspan font-weight="700">322.54M ac</tspan>  2026 PRF Rainfall-Index enrollment (72.84% penetration)</text>
+
+<line x1="824" y1="778" x2="1536" y2="778" stroke="#E4DDD0" stroke-width="1.5"/>
+
+<text class="sans" x="824" y="808" font-size="15" font-weight="700" letter-spacing="2.4" fill="#9E7D3E">ALSO VERIFIED IN THE BRIEFING</text>
+<text class="serif num" x="824" y="872" font-size="52" font-weight="700" fill="#1F4D36">52%</text>
+<text class="sans" x="930" y="848" font-size="18" font-weight="600" fill="#162B20">of grids show lower 10-yr expected net benefit</text>
+<text class="sans" x="930" y="874" font-size="17" fill="#4A5F53">(−$0.49 per $100 protection; producer premiums ~6% lower)</text>
+
+
+
+<!-- FOOTER -->
+<rect x="0" y="936" width="1600" height="64" fill="#1F4D36"/>
+<rect x="0" y="932" width="1600" height="4" fill="#C8A96A"/>
+<text class="sans" x="64" y="963" font-size="14.5" fill="#E4DDD0">Sources: USDA RMA (Apr 30 & Jun 2026); NDSU ARPC, Childress, Keeler & Turner</text>
+<text class="sans" x="64" y="984" font-size="14.5" fill="#E4DDD0">(Oct 30, upd. Dec 3, 2026) & ARPC Brief 2026-08 (Mar 2026).</text>
+<text class="sans" x="1536" y="975" font-size="17" font-weight="600" text-anchor="end" fill="#DFC285">Full 3-Tab Underwriting Workbook + 26-Page Briefing ($20) · agriconvergenceai.com/guide.html</text>
+</svg>
